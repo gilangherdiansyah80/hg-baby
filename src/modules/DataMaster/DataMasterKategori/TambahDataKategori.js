@@ -24,7 +24,7 @@ const TambahDataKategori = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:3000/api/kategori/create",
+        "https://hgbabykidswear.online/api/kategori/create",
         {
           method: "POST",
           headers: {

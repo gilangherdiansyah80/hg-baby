@@ -7,7 +7,7 @@ const TampilPengadaan = () => {
   const [dataPengadaan, setDataPengadaan] = useState([]);
 
   const fetchData = async () => {
-    const response = await fetch("http://localhost:3000/api/pengadaan");
+    const response = await fetch("https://hgbabykidswear.online/api/pengadaan");
     const data = await response.json();
     setDataPengadaan(data.payload.datas);
   };
@@ -19,7 +19,7 @@ const TampilPengadaan = () => {
   const handleSubmit = async (id) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/pengadaan/edit/${id}`,
+        `https://hgbabykidswear.online/api/pengadaan/edit/${id}`,
         {
           method: "PUT",
           headers: {

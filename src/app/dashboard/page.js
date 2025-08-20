@@ -9,19 +9,19 @@ const Home = () => {
   const [dataPenjualan, setDataPenjualan] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:3000/api/produk")
+    fetch("https://hgbabykidswear.online/api/produk")
       .then((response) => response.json())
       .then((data) => setDataProduk(data.payload.datas));
   }, []);
 
   useEffect(() => {
-    fetch("http://localhost:3000/api/kategori")
+    fetch("https://hgbabykidswear.online/api/kategori")
       .then((response) => response.json())
       .then((data) => setDataKategori(data.payload.datas));
   }, []);
 
   useEffect(() => {
-    fetch("http://localhost:3000/api/penjualan")
+    fetch("https://hgbabykidswear.online/api/penjualan")
       .then((response) => response.json())
       .then((data) => setDataPenjualan(data.payload.datas));
   });

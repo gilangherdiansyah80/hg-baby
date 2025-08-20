@@ -7,7 +7,7 @@ const TampilDataProduk = () => {
   const [dataProduk, setDataProduk] = useState([]);
 
   const fetchData = async () => {
-    const response = await fetch("http://localhost:3000/api/produk");
+    const response = await fetch("https://hgbabykidswear.online/api/produk");
     const data = await response.json();
     setDataProduk(data.payload.datas);
   };
@@ -19,7 +19,7 @@ const TampilDataProduk = () => {
   const handleDelete = async (id) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/produk/delete/${id}`,
+        `https://hgbabykidswear.online/api/produk/delete/${id}`,
         {
           method: "DELETE",
         }

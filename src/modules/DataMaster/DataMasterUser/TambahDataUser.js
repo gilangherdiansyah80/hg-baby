@@ -31,10 +31,13 @@ const TambahDataUser = () => {
       form.append("role", formData.role);
 
       // Mengirim permintaan ke server
-      const response = await fetch("http://localhost:3000/api/users/create", {
-        method: "POST",
-        body: form,
-      });
+      const response = await fetch(
+        "https://hgbabykidswear.online/api/users/create",
+        {
+          method: "POST",
+          body: form,
+        }
+      );
 
       if (!response.ok) {
         const errorData = await response.json();

@@ -21,7 +21,7 @@ const TambahDataPenjualan = () => {
 
   const fetchDataProduk = async () => {
     try {
-      const response = await fetch("http://localhost:3000/api/produk");
+      const response = await fetch("https://hgbabykidswear.online/api/produk");
       const data = await response.json();
       setDataProduk(data.payload.datas);
     } catch (error) {
@@ -40,7 +40,7 @@ const TambahDataPenjualan = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:3000/api/penjualan/create",
+        "https://hgbabykidswear.online/api/penjualan/create",
         {
           method: "POST",
           headers: {

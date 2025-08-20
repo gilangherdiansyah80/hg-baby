@@ -7,7 +7,7 @@ const TampilDataKategori = () => {
   const [dataKategori, setDataKategori] = useState([]);
 
   const fetchData = async (id) => {
-    const response = await fetch("http://localhost:3000/api/kategori");
+    const response = await fetch("https://hgbabykidswear.online/api/kategori");
     const data = await response.json();
     setDataKategori(data.payload.datas);
   };
@@ -19,7 +19,7 @@ const TampilDataKategori = () => {
   const handleDelete = async (id) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/kategori/delete/${id}`,
+        `https://hgbabykidswear.online/api/kategori/delete/${id}`,
         {
           method: "DELETE",
         }

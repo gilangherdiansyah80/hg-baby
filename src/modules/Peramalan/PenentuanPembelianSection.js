@@ -37,7 +37,7 @@ const PenentuanPembelianSection = () => {
   };
 
   const fetchDataPenjualan = async () => {
-    const response = await fetch("http://localhost:3000/api/penjualan");
+    const response = await fetch("https://hgbabykidswear.online/api/penjualan");
     const data = await response.json();
     setDataPenjualan(data.payload.datas);
   };
@@ -196,7 +196,7 @@ const PenentuanPembelianSection = () => {
   const handleSubmit = async () => {
     try {
       const response = await fetch(
-        "http://localhost:3000/api/pengadaan/create",
+        "https://hgbabykidswear.online/api/pengadaan/create",
         {
           method: "POST",
           headers: {

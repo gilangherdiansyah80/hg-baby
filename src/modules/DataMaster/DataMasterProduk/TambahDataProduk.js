@@ -26,13 +26,16 @@ const TambahDataProduk = () => {
     setError(null);
 
     try {
-      const response = await fetch("http://localhost:3000/api/produk/create", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json", // kirim sebagai JSON
-        },
-        body: JSON.stringify(formData), // kirim formData sebagai JSON string
-      });
+      const response = await fetch(
+        "https://hgbabykidswear.online/api/produk/create",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json", // kirim sebagai JSON
+          },
+          body: JSON.stringify(formData), // kirim formData sebagai JSON string
+        }
+      );
 
       if (!response.ok) {
         const errorData = await response.json();
@@ -61,7 +64,9 @@ const TambahDataProduk = () => {
 
   const fetchData = async () => {
     try {
-      const response = await fetch("http://localhost:3000/api/kategori");
+      const response = await fetch(
+        "https://hgbabykidswear.online/api/kategori"
+      );
       const data = await response.json();
       setDataKategori(data.payload.datas);
     } catch (error) {

@@ -13,7 +13,9 @@ const UbahDataKategori = ({ params }) => {
   // Fungsi untuk mendapatkan data produk
   const fetchData = async () => {
     try {
-      const response = await fetch(`http://localhost:3000/api/kategori/${id}`);
+      const response = await fetch(
+        `https://hgbabykidswear.online/api/kategori/${id}`
+      );
       const data = await response.json();
 
       if (response.ok) {
@@ -43,7 +45,7 @@ const UbahDataKategori = ({ params }) => {
     e.preventDefault();
     try {
       const response = await fetch(
-        `http://localhost:3000/api/kategori/edit/${id}`,
+        `https://hgbabykidswear.online/api/kategori/edit/${id}`,
         {
           method: "PUT",
           headers: {

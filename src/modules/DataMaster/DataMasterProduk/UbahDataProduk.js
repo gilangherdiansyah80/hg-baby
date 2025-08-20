@@ -18,7 +18,9 @@ const UbahDataProduk = ({ params }) => {
   // Ambil data produk berdasarkan ID
   const fetchProduk = async () => {
     try {
-      const response = await fetch(`http://localhost:3000/api/produk/${id}`);
+      const response = await fetch(
+        `https://hgbabykidswear.online/api/produk/${id}`
+      );
       const data = await response.json();
       if (response.ok) {
         setFormData({
@@ -38,7 +40,9 @@ const UbahDataProduk = ({ params }) => {
   // Ambil data kategori untuk dropdown
   const fetchKategori = async () => {
     try {
-      const response = await fetch("http://localhost:3000/api/kategori");
+      const response = await fetch(
+        "https://hgbabykidswear.online/api/kategori"
+      );
       const data = await response.json();
       setDataKategori(data.payload.datas);
     } catch (error) {
@@ -64,7 +68,7 @@ const UbahDataProduk = ({ params }) => {
     e.preventDefault();
     try {
       const response = await fetch(
-        `http://localhost:3000/api/produk/edit/${id}`,
+        `https://hgbabykidswear.online/api/produk/edit/${id}`,
         {
           method: "PUT",
           headers: {
